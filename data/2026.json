@@ -17115,13 +17115,159 @@
     {
      "t": "Q",
      "start": "2026-11-28T18:00Z",
-     "live": "https://www.servustv.com/de/page/AAYAWN1DYD9NL60SQP45",
      "broadcasts": [
       {
        "tv": "servus",
        "start": "2026-11-28T17:10Z",
        "label": "Vorbericht"
       }
+     ],
+     "replay": "https://www.servustv.com/de/page/AAYAWN1DYD9NL60SQP45",
+     "res": [
+      "RUS",
+      "ANT",
+      "NOR"
+     ],
+     "results": [
+      [
+       "1",
+       "RUS",
+       "1:22.557",
+       "1:22.079",
+       "1:21.695"
+      ],
+      [
+       "2",
+       "ANT",
+       "",
+       "",
+       "1:21.823"
+      ],
+      [
+       "3",
+       "NOR",
+       "",
+       "",
+       "1:22.175"
+      ],
+      [
+       "4",
+       "PIA",
+       "",
+       "",
+       "1:22.245"
+      ],
+      [
+       "5",
+       "HAD",
+       "",
+       "",
+       "1:22.291"
+      ],
+      [
+       "6",
+       "VER",
+       "",
+       "",
+       "1:22.332"
+      ],
+      [
+       "7",
+       "LEC",
+       "",
+       "",
+       "1:22.955"
+      ],
+      [
+       "8",
+       "LIN",
+       "",
+       "",
+       "1:23.032"
+      ],
+      [
+       "9",
+       "HAM",
+       "",
+       "",
+       "1:23.108"
+      ],
+      [
+       "10",
+       "LAW",
+       "",
+       "",
+       "1:23.134"
+      ],
+      [
+       "11",
+       "BEA",
+       "",
+       "1:23.367"
+      ],
+      [
+       "12",
+       "GAS",
+       "",
+       "1:23.568"
+      ],
+      [
+       "13",
+       "BOR",
+       "",
+       "1:23.654"
+      ],
+      [
+       "14",
+       "COL",
+       "",
+       "1:23.659"
+      ],
+      [
+       "15",
+       "CAM",
+       "",
+       "1:23.863"
+      ],
+      [
+       "16",
+       "HUL",
+       "",
+       "1:23.899"
+      ],
+      [
+       "17",
+       "SAI",
+       "1:24.370"
+      ],
+      [
+       "18",
+       "ALB",
+       "1:24.552"
+      ],
+      [
+       "19",
+       "ALO",
+       "1:24.710"
+      ],
+      [
+       "20",
+       "STR",
+       "1:25.250"
+      ],
+      [
+       "21",
+       "BOT",
+       "1:25.363"
+      ],
+      [
+       "22",
+       "PER",
+       "1:25.799"
+      ]
+     ],
+     "notes": [
+      "Q1-/Q2-Zeiten teils noch unvollständig; offizielle Liste von formula1.com folgt."
      ]
     },
     {
@@ -17147,7 +17293,7 @@
      ]
     }
    ],
-   "note": "Antonelli in allen drei Trainings Schnellster, Mercedes jeweils mit Doppelführung."
+   "note": "Russell holt die Pole vor Antonelli – Mercedes-Doppelführung; Antonelli war in allen drei Trainings Schnellster."
   },
   {
    "id": "abu",
