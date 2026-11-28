@@ -1,0 +1,805 @@
+{
+ "season": "2027",
+ "updated": "2026-11-28",
+ "standingsNote": "Saison 2027 startet am 14. März in Bahrain",
+ "standingsAfterRound": 0,
+ "provisional": "Offizieller FIA-Kalender. Senderaufteilung fix (ServusTV 13, ORF 11 Rennen; Sprints beim Sender des Wochenendes). Qualifying- und Rennzeiten vorläufig, Trainings- und Sprintzeiten geschätzt (≈).",
+ "drivers": {},
+ "teams": {},
+ "races": [
+  {
+   "id": "bhr",
+   "round": 1,
+   "name": "Bahrain",
+   "flag": "🇧🇭",
+   "circuit": "Bahrain International Circuit, Sakhir",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-03-12T12:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-03-12T16:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-03-13T12:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-03-13T16:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-03-14T15:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ksa",
+   "round": 2,
+   "name": "Saudi-Arabien",
+   "flag": "🇸🇦",
+   "circuit": "Jeddah Corniche Circuit",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-03-19T14:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-03-19T18:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-03-20T13:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-03-20T17:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-03-21T17:00Z"
+    }
+   ]
+  },
+  {
+   "id": "aus",
+   "round": 3,
+   "name": "Australien",
+   "flag": "🇦🇺",
+   "circuit": "Albert Park, Melbourne",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-04-02T00:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-04-02T04:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-04-03T00:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-04-03T04:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-04-04T03:00Z"
+    }
+   ]
+  },
+  {
+   "id": "jpn",
+   "round": 4,
+   "name": "Japan",
+   "flag": "🇯🇵",
+   "circuit": "Suzuka",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-04-09T02:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-04-09T06:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-04-10T02:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-04-10T06:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-04-11T05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "chn",
+   "round": 5,
+   "name": "China",
+   "flag": "🇨🇳",
+   "circuit": "Shanghai International Circuit",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-04-16T03:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-04-16T07:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-04-17T02:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-04-17T06:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-04-18T07:00Z"
+    }
+   ]
+  },
+  {
+   "id": "mia",
+   "round": 6,
+   "name": "Miami",
+   "flag": "🇺🇸",
+   "circuit": "Miami International Autodrome",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-04-30T16:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-04-30T20:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-05-01T15:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-05-01T19:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-05-02T20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "round": 7,
+   "name": "Kanada",
+   "flag": "🇨🇦",
+   "circuit": "Circuit Gilles Villeneuve, Montréal",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-05-21T16:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-05-21T20:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-05-22T16:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-05-22T20:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-05-23T20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "mon",
+   "round": 8,
+   "name": "Monaco",
+   "flag": "🇲🇨",
+   "circuit": "Circuit de Monaco",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-06-04T10:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-06-04T14:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-06-05T10:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-06-05T14:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-06-06T14:00Z"
+    }
+   ]
+  },
+  {
+   "id": "por",
+   "round": 9,
+   "name": "Portugal",
+   "flag": "🇵🇹",
+   "circuit": "Autódromo Internacional do Algarve, Portimão",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-06-18T11:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-06-18T15:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-06-19T10:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-06-19T14:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-06-20T14:00Z"
+    }
+   ],
+   "note": "Rückkehr in den Kalender."
+  },
+  {
+   "id": "gbr",
+   "round": 10,
+   "name": "Großbritannien",
+   "flag": "🇬🇧",
+   "circuit": "Silverstone",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-07-02T11:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-07-02T15:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-07-03T11:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-07-03T15:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-07-04T14:00Z"
+    }
+   ]
+  },
+  {
+   "id": "aut",
+   "round": 11,
+   "name": "Österreich",
+   "flag": "🇦🇹",
+   "circuit": "Red Bull Ring, Spielberg",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-07-09T11:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-07-09T15:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-07-10T10:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-07-10T14:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-07-11T13:00Z"
+    }
+   ]
+  },
+  {
+   "id": "bel",
+   "round": 12,
+   "name": "Belgien",
+   "flag": "🇧🇪",
+   "circuit": "Spa-Francorchamps",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-07-23T11:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-07-23T15:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-07-24T10:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-07-24T14:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-07-25T13:00Z"
+    }
+   ]
+  },
+  {
+   "id": "hun",
+   "round": 13,
+   "name": "Ungarn",
+   "flag": "🇭🇺",
+   "circuit": "Hungaroring, Mogyoród",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-07-30T11:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-07-30T15:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-07-31T10:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-07-31T14:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-08-01T13:00Z"
+    }
+   ]
+  },
+  {
+   "id": "ita",
+   "round": 14,
+   "name": "Italien",
+   "flag": "🇮🇹",
+   "circuit": "Monza",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-09-03T10:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-09-03T14:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-09-04T10:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-09-04T14:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-09-05T13:00Z"
+    }
+   ]
+  },
+  {
+   "id": "mad",
+   "round": 15,
+   "name": "Spanien",
+   "flag": "🇪🇸",
+   "circuit": "Madring, Madrid",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-09-10T11:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-09-10T15:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-09-11T10:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-09-11T14:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-09-12T13:00Z"
+    }
+   ]
+  },
+  {
+   "id": "aze",
+   "round": 16,
+   "name": "Aserbaidschan",
+   "flag": "🇦🇿",
+   "circuit": "Baku City Circuit",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-09-24T09:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-09-24T13:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-09-25T08:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-09-25T12:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-09-26T11:00Z"
+    }
+   ]
+  },
+  {
+   "id": "tur",
+   "round": 17,
+   "name": "Türkei",
+   "flag": "🇹🇷",
+   "circuit": "Istanbul Park",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-10-01T10:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-10-01T14:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-10-02T09:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-10-02T13:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-10-03T12:00Z"
+    }
+   ],
+   "note": "Rückkehr in den Kalender."
+  },
+  {
+   "id": "sgp",
+   "round": 18,
+   "name": "Singapur",
+   "flag": "🇸🇬",
+   "circuit": "Marina Bay Street Circuit",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-10-08T10:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-10-08T14:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-10-09T09:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-10-09T13:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-10-10T13:00Z"
+    }
+   ]
+  },
+  {
+   "id": "usa",
+   "round": 19,
+   "name": "USA",
+   "flag": "🇺🇸",
+   "circuit": "Circuit of the Americas, Austin",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-10-22T18:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-10-22T22:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-10-23T17:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-10-23T21:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-10-24T20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "mex",
+   "round": 20,
+   "name": "Mexiko",
+   "flag": "🇲🇽",
+   "circuit": "Autódromo Hermanos Rodríguez",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-10-29T18:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-10-29T22:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-10-30T17:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-10-30T21:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-10-31T20:00Z"
+    }
+   ]
+  },
+  {
+   "id": "bra",
+   "round": 21,
+   "name": "São Paulo",
+   "flag": "🇧🇷",
+   "circuit": "Interlagos",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-11-05T15:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-11-05T19:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-11-06T15:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-11-06T19:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-11-07T19:00Z"
+    }
+   ]
+  },
+  {
+   "id": "lvg",
+   "round": 22,
+   "name": "Las Vegas",
+   "flag": "🇺🇸",
+   "circuit": "Las Vegas Strip Circuit",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-11-19T01:30Z",
+     "est": true
+    },
+    {
+     "t": "FP2",
+     "start": "2027-11-19T05:00Z",
+     "est": true
+    },
+    {
+     "t": "FP3",
+     "start": "2027-11-20T00:30Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-11-20T04:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-11-21T04:00Z"
+    }
+   ]
+  },
+  {
+   "id": "qat",
+   "round": 23,
+   "name": "Katar",
+   "flag": "🇶🇦",
+   "circuit": "Lusail International Circuit",
+   "tv": "orf",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-12-03T14:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-12-03T18:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-12-04T14:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-12-04T18:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-12-05T16:00Z"
+    }
+   ]
+  },
+  {
+   "id": "abu",
+   "round": 24,
+   "name": "Abu Dhabi",
+   "flag": "🇦🇪",
+   "circuit": "Yas Marina Circuit",
+   "tv": "servus",
+   "sessions": [
+    {
+     "t": "FP1",
+     "start": "2027-12-10T10:30Z",
+     "est": true
+    },
+    {
+     "t": "SQ",
+     "start": "2027-12-10T14:30Z",
+     "est": true
+    },
+    {
+     "t": "S",
+     "start": "2027-12-11T10:00Z",
+     "est": true
+    },
+    {
+     "t": "Q",
+     "start": "2027-12-11T14:00Z"
+    },
+    {
+     "t": "R",
+     "start": "2027-12-12T13:00Z"
+    }
+   ]
+  }
+ ]
+}
