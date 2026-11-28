@@ -16959,7 +16959,146 @@
     {
      "t": "FP3",
      "start": "2026-11-28T14:30Z",
-     "live": "https://www.servustv.com/de/page/AA8245X2RL4NIMVLVHAC"
+     "replay": "https://www.servustv.com/de/page/AA8245X2RL4NIMVLVHAC",
+     "results": [
+      [
+       "1",
+       "ANT",
+       "1:22.400",
+       ""
+      ],
+      [
+       "2",
+       "RUS",
+       "+0.249s",
+       ""
+      ],
+      [
+       "3",
+       "VER",
+       "+0.510s",
+       ""
+      ],
+      [
+       "4",
+       "HAD",
+       "+0.687s",
+       ""
+      ],
+      [
+       "5",
+       "LEC",
+       "+0.808s",
+       ""
+      ],
+      [
+       "6",
+       "NOR",
+       "+0.868s",
+       ""
+      ],
+      [
+       "7",
+       "PIA",
+       "+0.889s",
+       ""
+      ],
+      [
+       "8",
+       "LIN",
+       "+1.251s",
+       ""
+      ],
+      [
+       "9",
+       "HAM",
+       "+1.376s",
+       ""
+      ],
+      [
+       "10",
+       "LAW",
+       "+1.659s",
+       ""
+      ],
+      [
+       "11",
+       "HUL",
+       "+1.797s",
+       ""
+      ],
+      [
+       "12",
+       "BOR",
+       "+1.831s",
+       ""
+      ],
+      [
+       "13",
+       "BEA",
+       "+1.943s",
+       ""
+      ],
+      [
+       "14",
+       "GAS",
+       "+1.981s",
+       ""
+      ],
+      [
+       "15",
+       "CAM",
+       "+2.230s",
+       ""
+      ],
+      [
+       "16",
+       "COL",
+       "+2.238s",
+       ""
+      ],
+      [
+       "17",
+       "ALO",
+       "+2.696s",
+       ""
+      ],
+      [
+       "18",
+       "SAI",
+       "+2.777s",
+       ""
+      ],
+      [
+       "19",
+       "ALB",
+       "+2.921s",
+       ""
+      ],
+      [
+       "20",
+       "STR",
+       "+3.365s",
+       ""
+      ],
+      [
+       "21",
+       "BOT",
+       "+3.857s",
+       ""
+      ],
+      [
+       "22",
+       "PER",
+       "+4.506s",
+       ""
+      ]
+     ],
+     "res": [
+      "ANT",
+      "RUS",
+      "VER"
+     ]
     },
     {
      "t": "Q",
@@ -16972,7 +17111,7 @@
      "live": "https://www.servustv.com/de/page/AAN6A3KGMQ6Y87FQL0MX"
     }
    ],
-   "note": "Mercedes-Doppelführung in beiden Freitagstrainings – Antonelli jeweils Schnellster."
+   "note": "Antonelli in allen drei Trainings Schnellster, Mercedes jeweils mit Doppelführung."
   },
   {
    "id": "abu",
