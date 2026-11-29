@@ -17286,7 +17286,7 @@
      ],
      "notes": [
       "Pérez wird wegen der Kollision mit Câmara in Las Vegas um 5 Startplätze zurückversetzt (startet ohnehin als Letzter).",
-      "Câmara droht eine Strafe wegen Behinderung von Bortoleto in Q2 (Untersuchung)."
+      "Câmara erhält wegen Behinderung von Bortoleto in Q2 eine Strafversetzung um 3 Plätze."
      ]
     },
     {
@@ -17309,6 +17309,34 @@
        "start": "2026-11-30T08:10Z",
        "label": "Wiederholung"
       }
+     ],
+     "grid": [
+      "RUS",
+      "ANT",
+      "NOR",
+      "PIA",
+      "HAD",
+      "VER",
+      "LEC",
+      "LIN",
+      "HAM",
+      "LAW",
+      "BEA",
+      "GAS",
+      "BOR",
+      "COL",
+      "HUL",
+      "SAI",
+      "ALB",
+      "CAM",
+      "ALO",
+      "STR",
+      "BOT",
+      "PER"
+     ],
+     "gridNotes": [
+      "Câmara: 3 Plätze Strafversetzung (Behinderung von Bortoleto in Q2), von P15 auf P18.",
+      "Pérez: 5 Plätze Strafversetzung (Kollision mit Câmara in Las Vegas) – startet ohnehin als Letzter."
      ]
     }
    ],
