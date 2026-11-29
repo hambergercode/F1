@@ -1,8 +1,8 @@
 {
  "season": "2026",
  "updated": "2026-11-29",
- "standingsNote": "Stand nach Runde 21 von 23 (Las Vegas, 22. Nov. 2026)",
- "standingsAfterRound": 21,
+ "standingsNote": "Stand nach Runde 22 von 23 (Katar, 29. Nov. 2026)",
+ "standingsAfterRound": 22,
  "championDriver": "ANT",
  "championTeam": "mercedes",
  "drivers": {
@@ -10,55 +10,55 @@
    "n": "Andrea Kimi Antonelli",
    "no": 12,
    "team": "mercedes",
-   "pts": 402
+   "pts": 427
   },
   "VER": {
    "n": "Max Verstappen",
    "no": 3,
    "team": "redbull",
-   "pts": 304
+   "pts": 316
   },
   "RUS": {
    "n": "George Russell",
    "no": 63,
    "team": "mercedes",
-   "pts": 264
+   "pts": 282
   },
   "HAM": {
    "n": "Lewis Hamilton",
    "no": 44,
    "team": "ferrari",
-   "pts": 267
+   "pts": 275
   },
   "LEC": {
    "n": "Charles Leclerc",
    "no": 16,
    "team": "ferrari",
-   "pts": 250
+   "pts": 256
   },
   "NOR": {
    "n": "Lando Norris",
    "no": 1,
    "team": "mclaren",
-   "pts": 264
+   "pts": 274
   },
   "PIA": {
    "n": "Oscar Piastri",
    "no": 81,
    "team": "mclaren",
-   "pts": 167
+   "pts": 182
   },
   "HAD": {
    "n": "Isack Hadjar",
    "no": 6,
    "team": "redbull",
-   "pts": 122
+   "pts": 126
   },
   "LAW": {
    "n": "Liam Lawson",
    "no": 30,
    "team": "rb",
-   "pts": 89
+   "pts": 91
   },
   "GAS": {
    "n": "Pierre Gasly",
@@ -88,7 +88,7 @@
    "n": "Gabriel Bortoleto",
    "no": 5,
    "team": "audi",
-   "pts": 14
+   "pts": 15
   },
   "HUL": {
    "n": "Nico Hülkenberg",
@@ -204,14 +204,14 @@
   }
  },
  "teams": {
-  "mercedes": 666,
-  "ferrari": 517,
-  "redbull": 440,
-  "mclaren": 431,
-  "rb": 114,
+  "mercedes": 709,
+  "ferrari": 531,
+  "redbull": 456,
+  "mclaren": 456,
+  "rb": 116,
   "alpine": 87,
   "haas": 31,
-  "audi": 28,
+  "audi": 29,
   "williams": 16,
   "aston": 7,
   "cadillac": 0
@@ -17347,10 +17347,177 @@
      "gridNotes": [
       "Câmara: 3 Plätze Strafversetzung (Behinderung von Bortoleto in Q2), von P15 auf P18.",
       "Pérez: 5 Plätze Strafversetzung (Kollision mit Câmara in Las Vegas) – startet ohnehin als Letzter."
+     ],
+     "results": [
+      [
+       "1",
+       "ANT",
+       "57",
+       "",
+       "25"
+      ],
+      [
+       "2",
+       "RUS",
+       "57",
+       "+31.476s",
+       "18"
+      ],
+      [
+       "3",
+       "PIA",
+       "57",
+       "+33.017s",
+       "15"
+      ],
+      [
+       "4",
+       "VER",
+       "57",
+       "+34.254s",
+       "12"
+      ],
+      [
+       "5",
+       "NOR",
+       "57",
+       "+39.131s",
+       "10"
+      ],
+      [
+       "6",
+       "HAM",
+       "57",
+       "+57.518s",
+       "8"
+      ],
+      [
+       "7",
+       "LEC",
+       "57",
+       "+58.001s",
+       "6"
+      ],
+      [
+       "8",
+       "HAD",
+       "57",
+       "+59.323s",
+       "4"
+      ],
+      [
+       "9",
+       "LAW",
+       "56",
+       "+1 Runde",
+       "2"
+      ],
+      [
+       "10",
+       "BOR",
+       "56",
+       "+1 Runde",
+       "1"
+      ],
+      [
+       "11",
+       "BEA",
+       "56",
+       "+1 Runde",
+       "0"
+      ],
+      [
+       "12",
+       "HUL",
+       "56",
+       "+1 Runde",
+       "0"
+      ],
+      [
+       "13",
+       "COL",
+       "56",
+       "+1 Runde",
+       "0"
+      ],
+      [
+       "14",
+       "GAS",
+       "56",
+       "+1 Runde",
+       "0"
+      ],
+      [
+       "15",
+       "SAI",
+       "56",
+       "+1 Runde",
+       "0"
+      ],
+      [
+       "16",
+       "CAM",
+       "56",
+       "+1 Runde",
+       "0"
+      ],
+      [
+       "17",
+       "ALB",
+       "55",
+       "+2 Runden",
+       "0"
+      ],
+      [
+       "18",
+       "PER",
+       "55",
+       "+2 Runden",
+       "0"
+      ],
+      [
+       "19",
+       "BOT",
+       "54",
+       "+3 Runden",
+       "0"
+      ],
+      [
+       "NC",
+       "ALO",
+       "34",
+       "DNF",
+       "0"
+      ],
+      [
+       "NC",
+       "STR",
+       "25",
+       "DNF",
+       "0"
+      ],
+      [
+       "NC",
+       "LIN",
+       "12",
+       "DNF",
+       "0"
+      ]
+     ],
+     "res": [
+      "ANT",
+      "RUS",
+      "PIA"
+     ],
+     "replay": "https://www.servustv.com/de/page/AAN6A3KGMQ6Y87FQL0MX",
+     "notes": [
+      "Russell verliert die Führung durch einen Fremdkörper (Styropor) im Unterboden und einen langen Boxenstopp – Antonelli feiert seinen 10. Saisonsieg.",
+      "Lindblad scheidet nach Unterbodenschaden aus der ersten Runde früh aus; auch beide Aston Martin (Alonso, Stroll) fallen aus.",
+      "Verstappen steht damit als Vize-Weltmeister fest."
      ]
     }
    ],
-   "note": "Russell holt die Pole vor Antonelli – Mercedes-Doppelführung; Antonelli war in allen drei Trainings Schnellster."
+   "note": "Antonelli gewinnt mit 31,5 s vor Russell, der nach Pole durch Styropor im Unterboden die Führung verliert. Piastri Dritter, Verstappen sichert sich als Vierter den Vize-WM-Titel."
   },
   {
    "id": "abu",
