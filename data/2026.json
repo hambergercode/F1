@@ -1,6 +1,6 @@
 {
  "season": "2026",
- "updated": "2026-11-29",
+ "updated": "2026-12-04",
  "standingsNote": "Stand nach Runde 22 von 23 (Katar, 29. Nov. 2026)",
  "standingsAfterRound": 22,
  "championDriver": "ANT",
@@ -17544,7 +17544,7 @@
      "broadcasts": [
       {
        "tv": "orf",
-       "start": "2026-12-04T12:35Z",
+       "start": "2026-12-04T12:50Z",
        "label": "ORF 1"
       }
      ]
@@ -17586,9 +17586,24 @@
        "label": "ORF 1 · Analyse"
       },
       {
+       "tv": "servus",
+       "start": "2026-12-06T17:10Z",
+       "label": "Rennzusammenfassung"
+      },
+      {
        "tv": "orf",
        "start": "2026-12-07T03:00Z",
        "label": "ORF 1 · Wiederholung"
+      },
+      {
+       "tv": "servus",
+       "start": "2026-12-07T08:15Z",
+       "label": "Rennzusammenfassung"
+      },
+      {
+       "tv": "orf",
+       "start": "2026-12-07T21:15Z",
+       "label": "ORF SPORT+ · Highlights"
       }
      ]
     }
