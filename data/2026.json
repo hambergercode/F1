@@ -1,6 +1,6 @@
 {
  "season": "2026",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "standingsNote": "Stand nach Runde 22 von 23 (Katar, 29. Nov. 2026)",
  "standingsAfterRound": 22,
  "championDriver": "ANT",
@@ -17840,7 +17840,9 @@
       "Câmara fährt auch im 2. Training den Haas anstelle von Ocon.",
       "Bortoleto und Colapinto mit identischer Bestzeit (1:26.480).",
       "Lindblad nur 7 Runden."
-     ]
+     ],
+     "replay": "https://on.orf.at/video/14350175/formel-1-zweites-training-grosser-preis-von-abu-dhabi",
+     "until": "2027-01-03T12:50Z"
     },
     {
      "t": "FP3",
