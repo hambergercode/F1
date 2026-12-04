@@ -17683,7 +17683,9 @@
      ],
      "notes": [
       "Nachwuchs-/Testfahrer im FP1: Iwasa (für Hadjar), Vesti (für Russell), Câmara (für Ocon); Vandoorne und Crawford fahren die Aston Martin anstelle von Alonso und Stroll."
-     ]
+     ],
+     "replay": "https://on.orf.at/video/14350171/formel-1-erstes-training-grosser-preis-von-abu-dhabi",
+     "until": "2027-01-03T09:20Z"
     },
     {
      "t": "FP2",
@@ -17849,7 +17851,8 @@
        "start": "2026-12-05T10:15Z",
        "label": "ORF 1"
       }
-     ]
+     ],
+     "live": "https://on.orf.at/live?channel=orf1&timestamp=1796465700000"
     },
     {
      "t": "Q",
