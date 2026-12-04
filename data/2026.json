@@ -17587,7 +17587,17 @@
       },
       {
        "tv": "servus",
+       "start": "2026-12-06T15:30Z",
+       "label": "ServusTV On · Re-Live"
+      },
+      {
+       "tv": "servus",
        "start": "2026-12-06T17:10Z",
+       "label": "Rennzusammenfassung"
+      },
+      {
+       "tv": "servus",
+       "start": "2026-12-06T23:05Z",
        "label": "Rennzusammenfassung"
       },
       {
@@ -17605,7 +17615,11 @@
        "start": "2026-12-07T21:15Z",
        "label": "ORF SPORT+ · Highlights"
       }
-     ]
+     ],
+     "alt": {
+      "tv": "servus",
+      "url": "https://www.servustv.com/de/page/AA5550JWTQXJNARDEFV5"
+     }
     }
    ]
   }
