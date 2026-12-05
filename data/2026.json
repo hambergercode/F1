@@ -18010,7 +18010,17 @@
        "label": "ORF 1"
       }
      ],
-     "live": "https://on.orf.at/livestream/14579151/formel-1-grosser-preis-von-abu-dhabi-f1-qualifying-in-voller-laenge"
+     "live": "https://on.orf.at/livestream/14579151/formel-1-grosser-preis-von-abu-dhabi-f1-qualifying-in-voller-laenge",
+     "res": [
+      "HAD",
+      "ANT",
+      "RUS"
+     ],
+     "notes": [
+      "Erste Pole-Position für Isack Hadjar (1:23.956), 0,117 s vor Antonelli.",
+      "Rote Flagge in Q2: Bortoleto bleibt mit Hydraulikproblem in Kurve 10 stehen.",
+      "Stewards untersuchen eine mögliche unsichere Freigabe von Bearman (Haas) vor Verstappen an der Boxenausfahrt."
+     ]
     },
     {
      "t": "R",
