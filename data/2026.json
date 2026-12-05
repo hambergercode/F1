@@ -17998,7 +17998,9 @@
       "Câmara fährt auch im 3. Training den Haas anstelle von Ocon.",
       "Über 15 Minuten ohne Streckenbetrieb zu Beginn; Verstappen erst nach rund einer halben Stunde auf der Strecke.",
       "Russell dreht sich am Ausgang der letzten Kurve (kurz Gelb), ohne Schaden."
-     ]
+     ],
+     "replay": "https://on.orf.at/video/14350436/formel-1-drittes-training-grosser-preis-von-abu-dhabi",
+     "until": "2027-01-04T10:15Z"
     },
     {
      "t": "Q",
@@ -18020,6 +18022,164 @@
       "Erste Pole-Position für Isack Hadjar (1:23.956), 0,117 s vor Antonelli.",
       "Rote Flagge in Q2: Bortoleto bleibt mit Hydraulikproblem in Kurve 10 stehen.",
       "Stewards untersuchen eine mögliche unsichere Freigabe von Bearman (Haas) vor Verstappen an der Boxenausfahrt."
+     ],
+     "replay": "https://on.orf.at/video/14350441/formel-1-qualifying-grosser-preis-von-abu-dhabi",
+     "until": "2027-01-04T13:55Z",
+     "results": [
+      [
+       "1",
+       "HAD",
+       "1:24.544",
+       "1:24.110",
+       "1:23.956"
+      ],
+      [
+       "2",
+       "ANT",
+       "1:25.142",
+       "1:24.692",
+       "1:24.073"
+      ],
+      [
+       "3",
+       "RUS",
+       "1:24.965",
+       "1:24.495",
+       "1:24.160"
+      ],
+      [
+       "4",
+       "VER",
+       "1:24.635",
+       "1:24.171",
+       "1:24.164"
+      ],
+      [
+       "5",
+       "PIA",
+       "1:25.028",
+       "1:24.360",
+       "1:24.222"
+      ],
+      [
+       "6",
+       "HAM",
+       "1:25.000",
+       "1:24.578",
+       "1:24.225"
+      ],
+      [
+       "7",
+       "NOR",
+       "1:25.303",
+       "1:24.534",
+       "1:24.309"
+      ],
+      [
+       "8",
+       "LEC",
+       "1:24.980",
+       "1:24.648",
+       "1:24.390"
+      ],
+      [
+       "9",
+       "LIN",
+       "1:25.171",
+       "1:24.713",
+       "1:24.966"
+      ],
+      [
+       "10",
+       "LAW",
+       "1:25.375",
+       "1:25.053",
+       "1:25.219"
+      ],
+      [
+       "11",
+       "GAS",
+       "1:25.503",
+       "1:25.169",
+       ""
+      ],
+      [
+       "12",
+       "HUL",
+       "1:25.414",
+       "1:25.210",
+       ""
+      ],
+      [
+       "13",
+       "COL",
+       "1:25.738",
+       "1:25.320",
+       ""
+      ],
+      [
+       "14",
+       "BEA",
+       "1:25.602",
+       "1:25.548",
+       ""
+      ],
+      [
+       "15",
+       "SAI",
+       "1:26.051",
+       "1:25.801",
+       ""
+      ],
+      [
+       "16",
+       "BOR",
+       "1:25.476",
+       "",
+       ""
+      ],
+      [
+       "17",
+       "ALB",
+       "1:26.102",
+       "",
+       ""
+      ],
+      [
+       "18",
+       "CAM",
+       "1:26.458",
+       "",
+       ""
+      ],
+      [
+       "19",
+       "ALO",
+       "1:26.513",
+       "",
+       ""
+      ],
+      [
+       "20",
+       "STR",
+       "1:26.810",
+       "",
+       ""
+      ],
+      [
+       "21",
+       "BOT",
+       "1:26.851",
+       "",
+       ""
+      ],
+      [
+       "22",
+       "PER",
+       "1:26.994",
+       "",
+       ""
+      ]
      ]
     },
     {
