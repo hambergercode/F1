@@ -18231,7 +18231,34 @@
       "tv": "servus",
       "url": "https://www.servustv.com/de/page/AA5550JWTQXJNARDEFV5"
      },
-     "live": "https://on.orf.at/live?channel=orf1&timestamp=1796559900000"
+     "live": "https://on.orf.at/live?channel=orf1&timestamp=1796559900000",
+     "grid": [
+      "HAD",
+      "ANT",
+      "RUS",
+      "VER",
+      "PIA",
+      "HAM",
+      "NOR",
+      "LEC",
+      "LIN",
+      "LAW",
+      "GAS",
+      "HUL",
+      "COL",
+      "BEA",
+      "SAI",
+      "BOR",
+      "ALB",
+      "CAM",
+      "ALO",
+      "STR",
+      "BOT",
+      "PER"
+     ],
+     "gridNotes": [
+      "Vorläufige Startaufstellung nach Qualifying-Ergebnis; bislang keine Strafversetzungen bekannt."
+     ]
     }
    ]
   }
