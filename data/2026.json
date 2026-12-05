@@ -17854,7 +17854,151 @@
        "label": "ORF 1"
       }
      ],
-     "live": "https://on.orf.at/live?channel=orf1&timestamp=1796465700000"
+     "live": "https://on.orf.at/live?channel=orf1&timestamp=1796465700000",
+     "results": [
+      [
+       "1",
+       "NOR",
+       "1:24.902",
+       "17"
+      ],
+      [
+       "2",
+       "RUS",
+       "+0.160s",
+       "16"
+      ],
+      [
+       "3",
+       "PIA",
+       "+0.202s",
+       "16"
+      ],
+      [
+       "4",
+       "VER",
+       "+0.253s",
+       "14"
+      ],
+      [
+       "5",
+       "ANT",
+       "+0.394s",
+       "17"
+      ],
+      [
+       "6",
+       "HAD",
+       "+0.442s",
+       "14"
+      ],
+      [
+       "7",
+       "HAM",
+       "+0.463s",
+       "19"
+      ],
+      [
+       "8",
+       "LEC",
+       "+0.570s",
+       "22"
+      ],
+      [
+       "9",
+       "LIN",
+       "+0.729s",
+       "14"
+      ],
+      [
+       "10",
+       "BOR",
+       "+0.844s",
+       "18"
+      ],
+      [
+       "11",
+       "LAW",
+       "+1.065s",
+       "22"
+      ],
+      [
+       "12",
+       "HUL",
+       "+1.070s",
+       "20"
+      ],
+      [
+       "13",
+       "COL",
+       "+1.492s",
+       "20"
+      ],
+      [
+       "14",
+       "BEA",
+       "+1.560s",
+       "18"
+      ],
+      [
+       "15",
+       "ALB",
+       "+1.817s",
+       "22"
+      ],
+      [
+       "16",
+       "SAI",
+       "+1.959s",
+       "19"
+      ],
+      [
+       "17",
+       "CAM",
+       "+2.005s",
+       "18"
+      ],
+      [
+       "18",
+       "GAS",
+       "+2.008s",
+       "20"
+      ],
+      [
+       "19",
+       "ALO",
+       "+2.182s",
+       "16"
+      ],
+      [
+       "20",
+       "STR",
+       "+2.457s",
+       "20"
+      ],
+      [
+       "21",
+       "BOT",
+       "+2.559s",
+       "16"
+      ],
+      [
+       "22",
+       "PER",
+       "+2.622s",
+       "18"
+      ]
+     ],
+     "res": [
+      "NOR",
+      "RUS",
+      "PIA"
+     ],
+     "notes": [
+      "Câmara fährt auch im 3. Training den Haas anstelle von Ocon.",
+      "Über 15 Minuten ohne Streckenbetrieb zu Beginn; Verstappen erst nach rund einer halben Stunde auf der Strecke.",
+      "Russell dreht sich am Ausgang der letzten Kurve (kurz Gelb), ohne Schaden."
+     ]
     },
     {
      "t": "Q",
@@ -17916,7 +18060,8 @@
      "alt": {
       "tv": "servus",
       "url": "https://www.servustv.com/de/page/AA5550JWTQXJNARDEFV5"
-     }
+     },
+     "live": "https://on.orf.at/live?channel=orf1&timestamp=1796559900000"
     }
    ]
   }
