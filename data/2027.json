@@ -1,9 +1,9 @@
 {
  "season": "2027",
- "updated": "2026-11-28",
+ "updated": "2026-12-18",
  "standingsNote": "Saison 2027 startet am 14. März in Bahrain",
  "standingsAfterRound": 0,
- "provisional": "Offizieller FIA-Kalender. Senderaufteilung fix (ServusTV 13, ORF 11 Rennen; Sprints beim Sender des Wochenendes). Qualifying- und Rennzeiten vorläufig, Trainings- und Sprintzeiten geschätzt (≈).",
+ "provisional": "Offizieller FIA-Kalender mit offiziellen Startzeiten für Sprint-Quali, Sprint, Qualifying und Rennen. Trainingszeiten noch nicht veröffentlicht – geschätzt (≈). Senderaufteilung fix (ServusTV 13, ORF 11).",
  "drivers": {},
  "teams": {},
  "races": [
@@ -17,18 +17,16 @@
    "sessions": [
     {
      "t": "FP1",
-     "start": "2027-03-12T12:30Z",
+     "start": "2027-03-12T11:30Z",
      "est": true
     },
     {
      "t": "SQ",
-     "start": "2027-03-12T16:30Z",
-     "est": true
+     "start": "2027-03-12T15:30Z"
     },
     {
      "t": "S",
-     "start": "2027-03-13T12:00Z",
-     "est": true
+     "start": "2027-03-13T12:00Z"
     },
     {
      "t": "Q",
@@ -69,7 +67,7 @@
     },
     {
      "t": "R",
-     "start": "2027-03-21T17:00Z"
+     "start": "2027-03-21T18:00Z"
     }
    ]
   },
@@ -83,26 +81,24 @@
    "sessions": [
     {
      "t": "FP1",
-     "start": "2027-04-02T00:30Z",
+     "start": "2027-04-02T01:30Z",
      "est": true
     },
     {
      "t": "SQ",
-     "start": "2027-04-02T04:30Z",
-     "est": true
+     "start": "2027-04-02T05:30Z"
     },
     {
      "t": "S",
-     "start": "2027-04-03T00:00Z",
-     "est": true
+     "start": "2027-04-03T01:00Z"
     },
     {
      "t": "Q",
-     "start": "2027-04-03T04:00Z"
+     "start": "2027-04-03T05:00Z"
     },
     {
      "t": "R",
-     "start": "2027-04-04T03:00Z"
+     "start": "2027-04-04T05:00Z"
     }
    ]
   },
@@ -121,13 +117,11 @@
     },
     {
      "t": "SQ",
-     "start": "2027-04-09T06:30Z",
-     "est": true
+     "start": "2027-04-09T06:30Z"
     },
     {
      "t": "S",
-     "start": "2027-04-10T02:00Z",
-     "est": true
+     "start": "2027-04-10T02:00Z"
     },
     {
      "t": "Q",
@@ -135,7 +129,7 @@
     },
     {
      "t": "R",
-     "start": "2027-04-11T05:00Z"
+     "start": "2027-04-11T06:00Z"
     }
    ]
   },
@@ -149,22 +143,22 @@
    "sessions": [
     {
      "t": "FP1",
-     "start": "2027-04-16T03:30Z",
+     "start": "2027-04-16T05:30Z",
      "est": true
     },
     {
      "t": "FP2",
-     "start": "2027-04-16T07:00Z",
+     "start": "2027-04-16T09:00Z",
      "est": true
     },
     {
      "t": "FP3",
-     "start": "2027-04-17T02:30Z",
+     "start": "2027-04-17T04:30Z",
      "est": true
     },
     {
      "t": "Q",
-     "start": "2027-04-17T06:00Z"
+     "start": "2027-04-17T08:00Z"
     },
     {
      "t": "R",
@@ -182,22 +176,22 @@
    "sessions": [
     {
      "t": "FP1",
-     "start": "2027-04-30T16:30Z",
+     "start": "2027-04-30T17:30Z",
      "est": true
     },
     {
      "t": "FP2",
-     "start": "2027-04-30T20:00Z",
+     "start": "2027-04-30T21:00Z",
      "est": true
     },
     {
      "t": "FP3",
-     "start": "2027-05-01T15:30Z",
+     "start": "2027-05-01T16:30Z",
      "est": true
     },
     {
      "t": "Q",
-     "start": "2027-05-01T19:00Z"
+     "start": "2027-05-01T20:00Z"
     },
     {
      "t": "R",
@@ -220,13 +214,11 @@
     },
     {
      "t": "SQ",
-     "start": "2027-05-21T20:30Z",
-     "est": true
+     "start": "2027-05-21T20:30Z"
     },
     {
      "t": "S",
-     "start": "2027-05-22T16:00Z",
-     "est": true
+     "start": "2027-05-22T16:00Z"
     },
     {
      "t": "Q",
@@ -234,7 +226,7 @@
     },
     {
      "t": "R",
-     "start": "2027-05-23T20:00Z"
+     "start": "2027-05-23T19:00Z"
     }
    ]
   },
@@ -253,13 +245,11 @@
     },
     {
      "t": "SQ",
-     "start": "2027-06-04T14:30Z",
-     "est": true
+     "start": "2027-06-04T14:30Z"
     },
     {
      "t": "S",
-     "start": "2027-06-05T10:00Z",
-     "est": true
+     "start": "2027-06-05T10:00Z"
     },
     {
      "t": "Q",
@@ -267,7 +257,7 @@
     },
     {
      "t": "R",
-     "start": "2027-06-06T14:00Z"
+     "start": "2027-06-06T13:00Z"
     }
    ]
   },
@@ -281,22 +271,22 @@
    "sessions": [
     {
      "t": "FP1",
-     "start": "2027-06-18T11:30Z",
+     "start": "2027-06-18T12:30Z",
      "est": true
     },
     {
      "t": "FP2",
-     "start": "2027-06-18T15:00Z",
+     "start": "2027-06-18T16:00Z",
      "est": true
     },
     {
      "t": "FP3",
-     "start": "2027-06-19T10:30Z",
+     "start": "2027-06-19T11:30Z",
      "est": true
     },
     {
      "t": "Q",
-     "start": "2027-06-19T14:00Z"
+     "start": "2027-06-19T15:00Z"
     },
     {
      "t": "R",
@@ -320,13 +310,11 @@
     },
     {
      "t": "SQ",
-     "start": "2027-07-02T15:30Z",
-     "est": true
+     "start": "2027-07-02T15:30Z"
     },
     {
      "t": "S",
-     "start": "2027-07-03T11:00Z",
-     "est": true
+     "start": "2027-07-03T11:00Z"
     },
     {
      "t": "Q",
@@ -452,13 +440,11 @@
     },
     {
      "t": "SQ",
-     "start": "2027-09-03T14:30Z",
-     "est": true
+     "start": "2027-09-03T14:30Z"
     },
     {
      "t": "S",
-     "start": "2027-09-04T10:00Z",
-     "est": true
+     "start": "2027-09-04T10:00Z"
     },
     {
      "t": "Q",
@@ -599,7 +585,7 @@
     },
     {
      "t": "R",
-     "start": "2027-10-10T13:00Z"
+     "start": "2027-10-10T12:00Z"
     }
    ]
   },
@@ -679,26 +665,24 @@
    "sessions": [
     {
      "t": "FP1",
-     "start": "2027-11-05T15:30Z",
+     "start": "2027-11-05T14:30Z",
      "est": true
     },
     {
      "t": "SQ",
-     "start": "2027-11-05T19:30Z",
-     "est": true
+     "start": "2027-11-05T18:30Z"
     },
     {
      "t": "S",
-     "start": "2027-11-06T15:00Z",
-     "est": true
+     "start": "2027-11-06T14:00Z"
     },
     {
      "t": "Q",
-     "start": "2027-11-06T19:00Z"
+     "start": "2027-11-06T18:00Z"
     },
     {
      "t": "R",
-     "start": "2027-11-07T19:00Z"
+     "start": "2027-11-07T17:00Z"
     }
    ]
   },
@@ -733,7 +717,8 @@
      "t": "R",
      "start": "2027-11-21T04:00Z"
     }
-   ]
+   ],
+   "note": "Samstagsrennen: Trainings 1+2 am Donnerstag, 3. Training und Qualifying am Freitag."
   },
   {
    "id": "qat",
@@ -745,18 +730,16 @@
    "sessions": [
     {
      "t": "FP1",
-     "start": "2027-12-03T14:30Z",
+     "start": "2027-12-03T13:30Z",
      "est": true
     },
     {
      "t": "SQ",
-     "start": "2027-12-03T18:30Z",
-     "est": true
+     "start": "2027-12-03T17:30Z"
     },
     {
      "t": "S",
-     "start": "2027-12-04T14:00Z",
-     "est": true
+     "start": "2027-12-04T14:00Z"
     },
     {
      "t": "Q",
@@ -778,18 +761,16 @@
    "sessions": [
     {
      "t": "FP1",
-     "start": "2027-12-10T10:30Z",
+     "start": "2027-12-10T09:30Z",
      "est": true
     },
     {
      "t": "SQ",
-     "start": "2027-12-10T14:30Z",
-     "est": true
+     "start": "2027-12-10T13:30Z"
     },
     {
      "t": "S",
-     "start": "2027-12-11T10:00Z",
-     "est": true
+     "start": "2027-12-11T10:00Z"
     },
     {
      "t": "Q",
