@@ -974,7 +974,8 @@
       "Verstappen, Sainz und Stroll ohne Zeit im Qualifying – Start mit Sondergenehmigung (107 %-Regel) von hinten."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-03-08"
   },
   {
    "id": "chn",
@@ -1777,7 +1778,8 @@
       "Albon Start aus der Boxengasse (Änderungen am Auto unter Parc-fermé-Bedingungen)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-03-15"
   },
   {
    "id": "jpn",
@@ -2557,7 +2559,8 @@
       "STR"
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-03-29"
   },
   {
    "id": "mia",
@@ -3360,7 +3363,8 @@
       "Hadjar im Qualifying disqualifiziert; Start aus der Boxengasse (zusätzliche Antriebselemente)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-05-03"
   },
   {
    "id": "can",
@@ -4161,7 +4165,8 @@
       "Stroll Start aus der Boxengasse (Parc-fermé-Änderungen, zusätzliche Antriebselemente)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-05-24"
   },
   {
    "id": "mon",
@@ -4942,7 +4947,8 @@
       "STR"
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-06-07"
   },
   {
    "id": "bcn",
@@ -5718,7 +5724,8 @@
       "Alonso Start aus der Boxengasse (Parc-fermé-Änderungen, zusätzliche Antriebselemente)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-06-14"
   },
   {
    "id": "aut",
@@ -6498,7 +6505,8 @@
       "STR"
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-06-28"
   },
   {
    "id": "gbr",
@@ -7309,7 +7317,8 @@
       "Gasly: 3 Plätze Strafversetzung (Behinderung im Qualifying). Stroll: 10 Plätze Strafversetzung (zusätzliche Antriebselemente)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-07-05"
   },
   {
    "id": "bel",
@@ -8113,7 +8122,8 @@
       "Norris, Sainz, Stroll: je 10 Plätze Strafversetzung (zusätzliche Antriebselemente). Hadjar (30 Plätze) und Alonso (20 Plätze): Start von hinten (Antriebselemente)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-07-19"
   },
   {
    "id": "hun",
@@ -8892,7 +8902,8 @@
       "Hamilton: 3 Plätze Strafversetzung (Behinderung im Qualifying). Antonelli: 3 Plätze Strafversetzung (Gelbe Flaggen missachtet). Pérez: Start aus der Boxengasse (Parc-fermé-Änderungen)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-07-26"
   },
   {
    "id": "ned",
@@ -9708,7 +9719,8 @@
    "teamOverride": {
     "LAW": "redbull",
     "TSU": "rb"
-   }
+   },
+   "raceDate": "2026-08-23"
   },
   {
    "id": "ita",
@@ -10498,7 +10510,8 @@
    "teamOverride": {
     "LAW": "redbull",
     "TSU": "rb"
-   }
+   },
+   "raceDate": "2026-09-06"
   },
   {
    "id": "mad",
@@ -11282,7 +11295,8 @@
    "teamOverride": {
     "LAW": "redbull",
     "TSU": "rb"
-   }
+   },
+   "raceDate": "2026-09-13"
   },
   {
    "id": "aze",
@@ -12067,7 +12081,8 @@
       "Sainz: 5 Plätze Strafversetzung (Gelbe Flaggen). Pérez: 3 Plätze (Behinderung). Alonso: 30 Plätze, Stroll: 20 Plätze (Antriebselemente)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-09-26"
   },
   {
    "id": "bhr",
@@ -12851,7 +12866,8 @@
      ]
     }
    ],
-   "note": "Wegen des Iran-Kriegs von Sakhir (12. April) nach Sepang verlegt, behält den Namen Bahrain-GP. Live bei ServusTV."
+   "note": "Wegen des Iran-Kriegs von Sakhir (12. April) nach Sepang verlegt, behält den Namen Bahrain-GP. Live bei ServusTV.",
+   "raceDate": "2026-10-04"
   },
   {
    "id": "sgp",
@@ -13658,7 +13674,8 @@
       "Russell: 60 Plätze Strafversetzung (Antriebselemente). Stroll, Alonso und Hadjar: Start aus der Boxengasse (Parc-fermé-Änderungen bzw. Antriebselemente; Hadjar ohne Qualifying-Zeit)."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-10-11"
   },
   {
    "id": "usa",
@@ -14440,7 +14457,8 @@
       "Lindblad: 5 Plätze, Colapinto: 10 Plätze, Bortoleto: 80 Plätze Strafversetzung (Antriebselemente). Stroll: Start aus der Boxengasse."
      ]
     }
-   ]
+   ],
+   "raceDate": "2026-10-25"
   },
   {
    "id": "mex",
@@ -15231,7 +15249,8 @@
      ]
     }
    ],
-   "note": "Antonelli mit P3 vorzeitig Weltmeister – jüngster Champion der Geschichte."
+   "note": "Antonelli mit P3 vorzeitig Weltmeister – jüngster Champion der Geschichte.",
+   "raceDate": "2026-11-01"
   },
   {
    "id": "bra",
@@ -16011,7 +16030,8 @@
      ]
     }
    ],
-   "note": "Verstappen von Startplatz 21 auf P2. Mercedes ist Konstrukteurs-Weltmeister."
+   "note": "Verstappen von Startplatz 21 auf P2. Mercedes ist Konstrukteurs-Weltmeister.",
+   "raceDate": "2026-11-08"
   },
   {
    "id": "lvg",
@@ -16660,7 +16680,8 @@
      "replay": "https://on.orf.at/video/14348906/formel-1-grosser-preis-von-las-vegas-2026"
     }
    ],
-   "note": "Verstappen siegt von der Pole (Antonelli nach Strafe von P6) mit 0,639 s vor Norris – nur 3 Sekunden zwischen den Top 5. Piastri von P17 aufs Podium, die Ferraris kollidieren."
+   "note": "Verstappen siegt von der Pole (Antonelli nach Strafe von P6) mit 0,639 s vor Norris – nur 3 Sekunden zwischen den Top 5. Piastri von P17 aufs Podium, die Ferraris kollidieren.",
+   "raceDate": "2026-11-21"
   },
   {
    "id": "qat",
@@ -17522,7 +17543,8 @@
      ]
     }
    ],
-   "note": "Antonelli gewinnt mit 31,5 s vor Russell, der nach Pole durch Styropor im Unterboden die Führung verliert. Piastri Dritter, Verstappen sichert sich als Vierter den Vize-WM-Titel."
+   "note": "Antonelli gewinnt mit 31,5 s vor Russell, der nach Pole durch Styropor im Unterboden die Führung verliert. Piastri Dritter, Verstappen sichert sich als Vierter den Vize-WM-Titel.",
+   "raceDate": "2026-11-29"
   },
   {
    "id": "abu",
@@ -18432,7 +18454,8 @@
      "until": "2027-01-05T12:00Z"
     }
    ],
-   "note": "Verstappen schnappt Piastri in der vorletzten Runde den Sieg weg, Antonelli Dritter. Nach 5-s-Strafe für Norris (P5) holt Red Bull mit einem Punkt Vorsprung P3 bei den Konstrukteuren vor McLaren."
+   "note": "Verstappen schnappt Piastri in der vorletzten Runde den Sieg weg, Antonelli Dritter. Nach 5-s-Strafe für Norris (P5) holt Red Bull mit einem Punkt Vorsprung P3 bei den Konstrukteuren vor McLaren.",
+   "raceDate": "2026-12-06"
   }
  ]
 }
